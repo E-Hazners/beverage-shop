@@ -62,3 +62,7 @@ python -m pytest
 ## Settings
 
 Optional environment variables: `DATABASE_URL`, `JWT_SECRET` (otherwise a random one is created in `backend/.jwt_secret`), `API_TARGET` for the address the frontend dev server uses to reach the backend.
+
+## Use of AI
+
+Claude (Anthropic) was used to add code to this GitHub repository and to help test the code.
