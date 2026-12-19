@@ -1,15 +1,18 @@
 import os
 os.environ["DATABASE_URL"] = "sqlite://"
+os.environ["JWT_SECRET"] = "only-for-the-tests-0123456789abcdef"
 from datetime import date, datetime, timedelta
 import pytest
 from sqlalchemy.pool import StaticPool
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker
 from fastapi.testclient import TestClient
-from app import models
+from app import models, security
 from app.database import Base, get_db
 from app.main import app
 from app.security import hash_password, create_token
+
+security.PBKDF2_ITERATIONS = 1_000  # fast hashing for the tests only
 
 
 @pytest.fixture()

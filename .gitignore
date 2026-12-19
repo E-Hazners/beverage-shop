@@ -1,11 +1,22 @@
+# dependencies and build output
 node_modules/
 dist/
-__pycache__/
-*.pyc
-*.db
-.pytest_cache/
 .venv/
 venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# local data and secrets
+*.db
 .env
+.env.*
+.jwt_secret
+
+# the report stays out of the public repository
+*.doc
+*.docx
+*.pdf
+
 .DS_Store
 __MACOSX/
