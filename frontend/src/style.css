@@ -1,0 +1,16 @@
+body{font-family:system-ui,Segoe UI,Arial,sans-serif;margin:0;background:#f6f7f9;color:#222}
+main{max-width:1000px;margin:0 auto;padding:16px}
+h1{display:flex;justify-content:space-between;align-items:center;font-size:24px}
+section{background:#fff;border-radius:8px;padding:16px;margin-bottom:16px;box-shadow:0 1px 3px #0001}
+input,select,button{padding:6px 10px;margin:3px 4px 3px 0;border:1px solid #bbb;border-radius:5px;font-size:14px}
+button{background:#2f6fed;color:#fff;border-color:#2f6fed;cursor:pointer}
+button:disabled{background:#aaa;border-color:#aaa;cursor:not-allowed}
+button.secondary{background:#fff;color:#2f6fed}
+button.danger{background:#d33;border-color:#d33}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin-top:10px}
+.card{border:1px solid #ddd;border-radius:8px;padding:10px;display:flex;flex-direction:column;gap:4px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{border-bottom:1px solid #eee;padding:6px;text-align:left}
+.badge{padding:2px 8px;border-radius:10px;background:#e8eefc;font-size:12px}
+.err{color:crimson}.ok{color:#177a2c}
+nav button{margin-right:6px}
